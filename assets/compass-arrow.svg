@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  width="48"
+  height="48"
+  viewBox="0 0 48 48"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+>
+  <!-- círculo de fundo sutil -->
+  <circle cx="24" cy="24" r="22" fill="#ffffff" fill-opacity="0.95" />
+  <circle cx="24" cy="24" r="20" fill="#1e90ff" fill-opacity="0.12" />
+  <!-- borda fina -->
+  <circle cx="24" cy="24" r="22" stroke="#e6edf3" stroke-width="1" />
+  <!-- seta / bússola -->
+  <g id="arrow" transform="translate(0,0)">
+    <path
+      d="M24 9 L30 26 L24 22 L18 26 Z"
+      fill="#007aff"
+      stroke="#005bb5"
+      stroke-width="0.6"
+      stroke-linejoin="round"
+    />
+    <!-- ponta interna (contraste) -->
+    <path
+      d="M24 11.5 L27.2 25 L24 22 L20.8 25 Z"
+      fill="#ffffff"
+      fill-opacity="0.18"
+    />
+    <!-- miolo central -->
+    <circle cx="24" cy="24" r="2.4" fill="#005bb5" />
+    <circle cx="24" cy="24" r="1.2" fill="#fff" />
+  </g>
+</svg>
